@@ -1,8 +1,3 @@
-<!-- imported-from-upstream -->
-**Originally created by [@once-ui-system](https://github.com/once-ui-system) in [once-ui-system/nextjs-starter](https://github.com/once-ui-system/nextjs-starter).** Imported under the **MIT** license with the original commit history, license, and credits preserved.
-
----
-
 # Once UI for Next.js
 
 A design system for indie builders, startups and freelancers. Once UI combines the simplicity of low-code with the power of code: write 70% less compared to shadcn + Tailwind. Includes 100+ advanced, open-source components.
